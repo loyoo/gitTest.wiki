@@ -1,12 +1,12 @@
 
 # 一、基本篇
 在git的一般使用中，如果发现错误的将不想staging的文件add进入index之后，想回退取消，则可以使用命令：git reset HEAD <file>...，同时git add完毕之后，git也会做相应的提示，比如：
-`
+
 Changes to be committed:   
    (use "git reset HEAD <file>..." to unstage)    
    
  new file:   Test.scala   
-`
+
 git reset [--hard|soft|mixed|merge|keep] [<commit>或HEAD]：将当前的分支重设（reset）到指定的<commit>或者HEAD（默认，如果不显示指定commit，默认是HEAD，即最新的一次提交），并且根据[mode]有可能更新index和working directory。mode的取值可以是hard、soft、mixed、merged、keep。下面来详细说明每种模式的意义和效果。
 
 ## A). --hard：
@@ -17,12 +17,13 @@ commit3: add test3.c
 commit2: add test2.c  
 commit1: add test1.c  
 `
+
 执行git reset --hard HEAD~1后，
 显示：HEAD is now at commit2，运行git log
-`
-commit2: add test2.c  
-commit1: add test1.c  
-`
+
+    commit2: add test2.c  
+    commit1: add test1.c  
+
 运行git st， 没有任何变化
 
 ## B). --soft：index和working directory中的内容不作任何改变，仅仅把HEAD指向<commit>。这个模式的效果是，执行完毕后，自从<commit>以来的所有改变都会显示在git status的"Changes to be committed"中。 
