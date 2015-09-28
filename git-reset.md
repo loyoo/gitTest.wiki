@@ -8,6 +8,8 @@ http://web.mit.edu/~mkgray/project/silk/root/afs/sipb/project/git/git-doc/git-re
 >   (use "git reset HEAD <file>..." to unstage) 
 > 
 > new file:   Test.scala 
+
+
 git reset [--hard|soft|mixed|merge|keep] [<commit>或HEAD]：将当前的分支重设（reset）到指定的<commit>或者HEAD（默认，如果不显示指定commit，默认是HEAD，即最新的一次提交），并且根据[mode]有可能更新index和working directory。mode的取值可以是hard、soft、mixed、merged、keep。下面来详细说明每种模式的意义和效果。
 A). --hard：重设（reset） index和working directory，自从<commit>以来在working directory中的任何改变都被丢弃，并把HEAD指向<commit>。 
 具体一个例子，假设有三个commit， git st:
