@@ -13,14 +13,14 @@
 * 大括号内为空块且不属于多块语句(if/else 或 try/catch/finally)时可使用简洁不换行模式:{}.
 正确示例:
 
-    if (condition()) {
-      console.log('ok');
-    } else {
-      try {
-        var foo = fun(){};
-      } catch (Exception e) {
+      if (condition()) {
+        console.log('ok');
+      } else {
+        try {
+          var foo = fun(){};
+        } catch (Exception e) {
+        }
       }
-    }
 
 ### 空白
 * 块之间留一个空行,一般语句之间通常不空行,可以按逻辑加入空行以示区分,比如多个不同类型的变量赋值语句.
@@ -34,12 +34,13 @@
 * 方法链,每行只有一个方法,每行以.号开头,同时合理使用缩进.
 示例:
 
-    user
-      .findOne({ name: 'foo' })
-      .populate('bar')
-      .exec(function(err, user) {
-        return true;
-       });
+      user
+        .findOne({ name: 'foo' })
+        .populate('bar')
+        .exec(function(err, user) {
+          return true;
+         });
+
 * 一行超过80或100字符时,可以换行或设置自动换行.
   * ,号不在行首.
   * 方法名与左括号留在同一行.
@@ -71,32 +72,34 @@
 * 尽早return,避免深层嵌套.
 正确示例:
 
-    function isPercentage(val) {
-     if (val < 0) {
-      return false;
-     }
+      function isPercentage(val) {
+       if (val < 0) {
+        return false;
+       }
 
-     if (val > 100) {
-      return false;
-     }
+       if (val > 100) {
+        return false;
+       }
 
-     return true;
-    }
+       return true;
+      }
+
 错误示例:
 
-    function isPercentage(val) {
-     if (val >= 0) {
-      if (val < 100) {
-       return true;
-      } else {
-       return false;
+      function isPercentage(val) {
+       if (val >= 0) {
+        if (val < 100) {
+         return true;
+        } else {
+         return false;
+        }
+       } else {
+        return false;
+       }
       }
-     } else {
-      return false;
-     }
-    }
-
+    
 * 禁止使用： eval,with, Object.freeze, Object.preventExtensions, Object.seal
+
 
 
 
