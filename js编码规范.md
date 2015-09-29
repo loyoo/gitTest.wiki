@@ -12,6 +12,7 @@
 * 左大括号前不换行,后换行,右大括号前换行,如果右大括号后无语句,则独占一行.
 * 大括号内为空块且不属于多块语句(if/else 或 try/catch/finally)时可使用简洁不换行模式:{}.
 正确示例:
+
     if (condition()) {
       console.log('ok');
     } else {
@@ -32,6 +33,7 @@
 * 一行一个语句,除块结构外,必须以;号结束.
 * 方法链,每行只有一个方法,每行以.号开头,同时合理使用缩进.
 示例:
+
     user
       .findOne({ name: 'foo' })
       .populate('bar')
@@ -46,6 +48,7 @@
   * 自动换行时建议缩进4空格.
 
 示例:
+
     var para = [{'aaa':'bbbb','ccc':'ddddd','ccc':'ddddd','ccc':'ddddd','ccc':'ddddd',
         'ccc':'ddddd','ccc':'ddddd','ccc':'ddddd','ccc':'ddddd','ccc':'ddddd','ccc':function(){
           print();
@@ -67,6 +70,7 @@
 * 尽量不使用大方法,每个方法解决一个小问题.
 * 尽早return,避免深层嵌套.
 正确示例:
+
     function isPercentage(val) {
      if (val < 0) {
       return false;
@@ -79,6 +83,7 @@
      return true;
     }
 错误示例:
+
     function isPercentage(val) {
      if (val >= 0) {
       if (val < 100) {
@@ -90,6 +95,7 @@
       return false;
      }
     }
+
 * 禁止使用： eval,with, Object.freeze, Object.preventExtensions, Object.seal
 
 
