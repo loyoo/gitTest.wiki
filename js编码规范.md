@@ -1,5 +1,6 @@
 # js及node编码规范
 适用于javascript 和 nodejs.
+源文件使用utf-8编码,换行使用\n.
 
 ## 源码部分
 
